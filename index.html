@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Beauty | By Hajar </title>
+
+
+    <link rel="icon" href="img/Logo/LogoTitle2.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="nav-cart">
+        <div class="top-cart">
+            <h4>Cart Items : <span class="cart-item-counter">0</span></h4>
+            <span class="close-cart" onclick="close_item_cart()"> <i class="fa-solid fa-x"></i></span>
+        </div>
+
+        <div class="in-cart" id="cart-item">
+
+        </div>
+
+        <div class="bottom-cart">
+            <div class="total">
+                <p>Subtotal</p>
+                <p class="price-cart-toral">$ 230</p>
+            </div>
+
+            <div class="button-cart">
+                <a href="checkout.html" class="btn-cart btn ">CHECKOUT</a>
+                <span class="btn-cart trans-bg btn" onclick="close_item_cart()">SHOP MORE</span>
+            </div>
+        </div>
+    </div>
+
+
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <a href="index.html" class="logo"><img src="img/Logo/logo2.jpg" alt=""></a>
+
+                <form action="" class="search-box">
+
+                    <div class="select-box">
+                        <select name="category" id="category">
+
+                            <option value="AllCategories">All Categories</option>
+                            <option value="Face">Face</option>
+                            <option value="Eyes">Eyes</option>
+                            <option value="Lips">Lips</option>
+                            <option value="Nails">Nails</option>
+                            <option value="ToolsAccessories">Tools & Accessories</option>
+                            <option value="SetsRemovers">Sets & Removers</option>
+
+                        </select>
+                    </div>
+
+                    <input type="text" name="search" id="search" placeholder="Search For Products" required>
+
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+
+                <div class="icons">
+
+                    <div class="icon">
+                        <a href="">
+                            <i class="fa-regular fa-heart"></i>
+                            <span class="count count-fav">0</span>
+                        </a>
+                    </div>
+
+                    <div onclick="Open_item_cart()" class="icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="count count-cart-products">0</span>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-header">
+            <div class="container">
+                <nav class="nav">
+                    <span class="open-menu-links" onclick="Open_menu_links()"><i class="fa-solid fa-bars"></i></span>
+                    <div class="category-nav">
+                        <div  onclick="Open_Catag_List()" class="category-btn">
+                            <i class="fa-solid fa-bars"></i>
+                            <p>Browse category</p>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+
+                        <div class="category-nav-list">
+                            <a href="#">Top 10 offers</a>
+                            <a href="#">Top 10 offers</a>
+                            <a href="#">Top 10 offers</a>
+                            <a href="#">Top 10 offers</a>
+                            <a href="#">Top 10 offers</a>
+                            <a href="#">Top 10 offers</a>
+                        </div>
+                    </div>
+                    <ul class="nav-links">
+                        <span class="close-menu-links" onclick="Open_menu_links()"><i class="fa-solid fa-x"></i></span>
+                        <li class="active"> <a href="index.html">Home</a></li>
+                        <li> <a href="index.html">About</a></li>
+                        <li> <a href="index.html">Accesories</a></li>
+                        <li> <a href="index.html">Blog</a></li>
+                        <li> <a href="index.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="login-signup btns">
+                    <a href="" class="btn">Login <i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="" class="btn">Sign UP <i class="fa-solid fa-user-plus"></i></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="slider">
+        <div class="container">
+
+            <div class="slide-swp mySwiper">
+
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href=""><img src="img/swp-1.png" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href=""><img src="img/swp-2.png" alt=""></a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href=""><img src="img/swp-3.png" alt=""></a>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+
+            </div>
+
+            <div class="banner-2">
+                <a href=""><img src="img/swp-4.png" alt=""></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="banners-4">
+        <div class="container">
+
+            <div class="box">
+                <a href="" class="link-btn"></a>
+                <img src="img/b4-1.png" alt="">
+                <div class="text">
+                    <h5>Break Disconed</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br>To</p>
+                        <span>30%</span>
+                    </div>
+                    <h6>Shop Now</h6>
+                </div>
+            </div>
+
+            <div class="box">
+                <a href="" class="link-btn"></a>
+                <img src="img/b4-2.webp" alt="">
+                <div class="text">
+                    <h5>Break Disconed</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br>To</p>
+                        <span>50%</span>
+                    </div>
+                    <h6>Shop Now</h6>
+                </div>
+            </div>
+
+            <div class="box">
+                <a href="" class="link-btn"></a>
+                <img src="img/b4-3.png" alt="">
+                <div class="text">
+                    <h5>Break Disconed</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br>To</p>
+                        <span>35%</span>
+                    </div>
+                    <h6>Shop Now</h6>
+                </div>
+            </div>
+
+            <div class="box">
+                <a href="" class="link-btn"></a>
+                <img src="img/b4-4.webp" alt="">
+                <div class="text">
+                    <h5>Break Disconed</h5>
+                    <h5>deals on this</h5>
+                    <div class="sale">
+                        <p>Up <br>To</p>
+                        <span>60%</span>
+                    </div>
+                    <h6>Shop Now</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="slider-products slide">
+        <div class="container">
+
+            <div class="slide-product mySwiper ">
+
+                <div class="top-slide">
+                    <h2><i class="fa-solid fa-tags"></i> Hot Deals</h2>
+                </div>
+
+                <div class="products swiper-wrapper" id="swiper-item-sale">
+
+                </div>
+
+                <div class="swiper-button-next btn-swip"></div>
+                <div class="swiper-button-prev btn-swip"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="banners">
+        <div class="container">
+            <div class="banners-boxs banner-2-img">
+                <a href="" class="box"> <img src="img/BS-1.png" alt=""></a>
+                <a href="" class="box"> <img src="img/BS-4.png" alt=""></a>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="slider-products slide">
+        <div class="container">
+
+            <div class="slide-product mySwiper ">
+
+                <div class="top-slide">
+                    <h2><i class="fa-solid fa-tags"></i> face products </h2>
+                </div>
+
+                <div class="products swiper-wrapper" id="swiper-item-face">
+
+                </div>
+
+                <div class="swiper-button-next btn-swip"></div>
+                <div class="swiper-button-prev btn-swip"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slider-products slide">
+        <div class="container">
+
+            <div class="slide-product mySwiper ">
+
+                <div class="top-slide">
+                    <h2><i class="fa-solid fa-tags"></i> Eyes&Lips products </h2>
+                </div>
+
+                <div class="products swiper-wrapper" id="swiper-item-E&L">
+
+                </div>
+
+                <div class="swiper-button-next btn-swip"></div>
+                <div class="swiper-button-prev btn-swip"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="banners">
+        <div class="container">
+            <div class="banners-boxs banner-3-img">
+                <a href="" class="box"> <img src="img/BS2-1.jpg" alt=""></a>
+                <a href="" class="box"> <img src="img/BS2-3.png" alt=""></a>
+                <a href="" class="box"> <img src="img/BS2-2.png" alt=""></a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="slider-products slide">
+        <div class="container">
+
+            <div class="slide-product mySwiper ">
+
+                <div class="top-slide">
+                    <h2><i class="fa-solid fa-tags"></i> Other products </h2>
+                </div>
+
+                <div class="products swiper-wrapper" id="swiper-item-other">
+
+                </div>
+
+                <div class="swiper-button-next btn-swip"></div>
+                <div class="swiper-button-prev btn-swip"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer id="footer">
+        <div class="container">
+
+            <div class="f-1">
+                <a href="#footer" class="logo"><img src="img/Logo/logo2.png" style="border-radius: 50%; width: 220px; "
+                        alt=""></a>
+                <p>
+                    Enhance Your Natural Beauty <br>
+                    ,Elegant Makeup Collection
+                </p>
+                <div class="social">
+                    <a href="#footer">
+                        <div class="phone"><i class="fa-solid fa-phone"></i></div>
+                    </a>
+                    <a href="#footer">
+                        <div class="face"><i class="fa-brands fa-facebook-f"></i></div>
+                    </a>
+                    <a href="#footer">
+                        <div class="insta"><i class="fa-brands fa-instagram"></i></div>
+                    </a>
+                    <a href="#footer">
+                        <div class="twitter"><i class="fa-brands fa-x-twitter"></i></div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="f-2">
+                <h5> Find it fast </h5>
+                <ul>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Face products </a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Eyes products </a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Lips products </a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Nails products </a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Tools & Accessories </a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Sets & Removers </a></li>
+                </ul>
+            </div>
+
+            <div class="f-2">
+                <h5> Quick Links </h5>
+                <ul>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Your Account</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Returns & Exchanges</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Shipping & Deilvery</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Estimated Delivery Time</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Purchase History</a></li>
+                </ul>
+            </div>
+
+            <div class="f-2">
+                <h5> Services Us </h5>
+                <ul>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Support Center</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Term & Conditions</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Privacy Policy</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> Help</a></li>
+                    <li><a href="#footer"><i class="fa-solid fa-caret-right"></i> FAQS</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="bottom-footer">
+            <div class="container">
+                <p>&copy;<span> Beauty|ByHajar.</span> All Rights Reserved </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/items_home.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/swiper.js"></script>
+
+</body>
+
+
+
+
+</html>
