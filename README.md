@@ -2,7 +2,7 @@
 
 A static, responsive beauty and makeup storefront built with HTML, CSS and vanilla JavaScript.
 
-**Live demo:** https://mohamedtahai.github.io/E-commarce-HajerStore-/
+**Live demo:** https://e-commarce-hajerstore.vercel.app/
 
 ## Features
 
@@ -76,12 +76,13 @@ Edit `products.json`:
 
 ## Deployment
 
-The site is hosted on GitHub Pages from the `gh-pages` branch. To publish new changes:
+The site is hosted on [Vercel](https://vercel.com/). Every push to `main` is deployed automatically:
 
 ```bash
 git push origin main
-git push origin main:gh-pages
 ```
+
+No build command or output directory is needed.
 
 ## Current limitations
 
